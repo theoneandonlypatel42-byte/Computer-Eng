@@ -1,0 +1,42 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Georgia', serif;
+    background: linear-gradient(135deg, #d6e9f8, #f0f4f8);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.welcome-box {
+    text-align: center;
+    padding: 60px 80px;
+    background: white;
+    border-radius: 16px;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.1);
+}
+
+
+
+p {
+    font-size: 1.1rem;
+    color: #666;
+    margin-bottom: 30px;
+}
+
+.continue-btn {
+    background-color: #e8736e;
+    color: white;
+    border: none;
+    padding: 14px 40px;
+    font-size: 10px
+}
+
+.continue-btn:hover {
+    background-color: #c0504d;
+}

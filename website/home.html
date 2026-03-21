@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Website</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <h2 class="logo">Dhruvil Patel</h2>
+      <button class='menu-toggle' onclick="toggleMenu()">☰</button>
+        <nav id="navMenu" class="navigation">
+           
+            <a href="home.html">Home</a>
+            <a href="About.html">About</a>
+            <a href="Hobbies.html">Hobbies</a>
+          <a href="WorkExperience.html">Job Experience</a>
+
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="gallery">
+            <h2>Gallery</h2>
+            <div class="slider">
+                <button id="previousBtn">Previous</button>
+                <img id="sliderimage" src="unamed(4).png" alt="Volleyball">
+                <button id="nextBtn">Next</button>
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2>Contact Me</h2>
+            <form id="myForm">
+                <label>Name:</label>
+                <input id="nameInput" type="text">
+
+                <label>Email:</label>
+                <input id="emailInput" type="email">
+
+                <label>Message:</label>
+                <textarea id="messageInput"></textarea>
+
+                <br><br>
+                <button type="submit">Send Message</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>Contact: <a href="mailto:dhru7610@scdsb">dhru7610@scdsb</a></p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

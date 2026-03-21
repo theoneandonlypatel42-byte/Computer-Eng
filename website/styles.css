@@ -1,0 +1,308 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+
+/* BODY */
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    background-image: url("2ca52219-6076-4c4f-a06b-766703e8dda7.png");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+
+/* HEADER */
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 20px 100px;
+    background-image: url("b7f4221e-2ffa-45c1-81e4-863b6d996715.png");
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+/* LOGO */
+.logo {
+    font-size: 30px;
+    font-weight: bold;
+color: #2c3e50;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+
+/* NAV LINKS */
+.navigation a {
+    font-size: 25px;
+   color: #2c3e50;
+    text-decoration: none;
+    font-weight: 500;
+    margin-left: 40px;
+}
+
+
+.navigation a:hover {
+    color: #ff6b6b;
+}
+
+
+
+/* SUBMIT BUTTON */
+.btn {
+    width: 100%;
+    height: 45px;
+    background: #ff6b6b;
+    border: none;
+    color: #fff;
+    font-size: 18px;
+    border-radius: 8px;
+}
+
+
+#gallery h2, #contact h2 {
+    text-align: center;
+    margin-top: 40px;
+     background: none;        
+    color: #2c3e50;          
+    font-size: 32px;
+}
+
+/* ABOUT PAGE CONTENT */
+.content {
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 40px;
+    padding: 100px 50px 50px 50px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+
+.text {
+    flex: 1;
+    padding: 30px;
+    background-color: rgba(255, 255, 255, 0.95);
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+
+.text h2 {
+    font-size: 32px;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+
+.text p {
+    font-size: 18px;
+    line-height: 1.8;
+    color: #555;
+    letter-spacing: 0.5px;
+}
+
+
+/* HOBBY IMAGES */
+.hobbie-img {
+    display: flex;
+    justify-content: center;
+    gap:40px;
+    flex-wrap: wrap;
+    padding:50px 20px;
+    margin-top: 30px;
+}
+
+
+.hobbie-img img {
+    width: 250px;
+    height: 250px;
+    border-radius: 15px;
+    border: 3px solid #89CFF0;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+}
+
+
+.hobbie-img img:hover {
+    transform: scale(1.08);
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.4);
+}
+
+
+/* ABOUT PAGE PHOTO */
+.img-me {
+    width: 50%;
+    max-width: 450px;
+    min-width: 300px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+    height: auto;
+    border: 3px solid #89CFF0;
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+    object-fit: cover;
+    flex-shrink: 0;
+}
+
+
+.img-me:hover {
+    transform: scale(1.05);
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.4);
+}
+
+
+/* FOOTER */
+footer {
+    background: #333;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
+
+
+/* JOB EXPERIENCE TABLE */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 30px;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 15px;
+    text-align: left;
+    font-size: 16px;
+}
+
+th {
+    background: #4a90e2;
+    color: white;
+    font-weight: 600;
+}
+
+
+/* IMAGE SLIDER */
+.slider {
+    margin-top: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+
+#sliderimage {
+    width: 350px;
+    height: 350px;
+    border-radius: 10px;
+    border: 3px solid #89CFF0;
+}
+
+
+#previousBtn, #nextBtn {
+    padding: 10px 20px;
+    background: #ff6b6b;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+
+/* CONTACT FORM */
+#myForm {
+    max-width: 500px;
+    margin: 60px auto 50px;
+    padding: 20px;
+    background: white;
+    border-radius: 10px;
+}
+
+#myForm input, #myForm textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+
+/* job experience page */
+.wrapper {
+    padding: 120px 50px 50px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Hobbies Page Flexbox */
+.page-title {
+    font-size: 47px;
+    text-align: center;
+    margin: 100px 0 20px;
+    color: brown;
+}
+
+.hobbies-container {
+    display: flex;
+    gap: 50px;
+    max-width: 1100px;
+    margin: 100px auto;
+}
+
+.hobby-column {
+    flex: 1;
+    background: white;
+    padding: 25px;
+    margin-bottom: 21px;
+    border-radius: 8px;
+    border: 2px solid #89CFF0;
+}
+
+/* The hamburger menu which onlyy shows on smaller screens */
+
+@media (max-width: 768px) {
+    .menu-toggle {
+         display: block;
+          margin-left: auto;
+
+    }
+
+    .navigation {
+        display: none;
+        flex-direction: column;
+    }
+
+    .navigation.show {
+        display: flex;
+    }
+
+    .hobbies-container {
+        flex-direction: column;
+    }
+
+    .content {
+        flex-direction: column;
+    }
+
+    .slider {
+        flex-direction: column;
+    }
+}
