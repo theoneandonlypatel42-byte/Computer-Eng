@@ -56,4 +56,4 @@ function toggleMenu(){
 
 //Why I Dont have it going to a database//
 
-// I wanted to make a contaact form that would let me receive messages from the website, but due to the shortage of time and the fact that I have no experience with databases, I sadly could not implement this feature. I hope to learn how to do this in the future and add it to my website, but for now, I just have a simple form that validates the input and shows an alert message when the user submits the form
+// I wanted to make a contaact form that would let me receive messages from the website, but due to the shortage of time and the fact that I have no experience with databases, I sadly could not implement this feature. I hope to learn how to do this in the future and add it to my website, but for now, I just have a simple form that validates the input and shows an alert message when the user submits the form    
